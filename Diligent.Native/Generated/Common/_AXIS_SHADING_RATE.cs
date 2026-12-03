@@ -1,0 +1,9 @@
+namespace Diligent;
+
+public enum _AXIS_SHADING_RATE
+{
+    AXIS_SHADING_RATE_1X = 0x0,
+    AXIS_SHADING_RATE_2X = 0x1,
+    AXIS_SHADING_RATE_4X = 0x2,
+    AXIS_SHADING_RATE_MAX = AXIS_SHADING_RATE_4X,
+}

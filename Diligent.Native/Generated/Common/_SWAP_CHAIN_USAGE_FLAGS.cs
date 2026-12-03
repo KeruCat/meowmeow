@@ -1,0 +1,12 @@
+namespace Diligent;
+
+[System.Flags]
+public enum _SWAP_CHAIN_USAGE_FLAGS
+{
+    SWAP_CHAIN_USAGE_NONE = ((int)(0U)),
+    SWAP_CHAIN_USAGE_RENDER_TARGET = ((int)(1U << 0)),
+    SWAP_CHAIN_USAGE_SHADER_RESOURCE = ((int)(1U << 1)),
+    SWAP_CHAIN_USAGE_INPUT_ATTACHMENT = ((int)(1U << 2)),
+    SWAP_CHAIN_USAGE_COPY_SOURCE = ((int)(1U << 3)),
+    SWAP_CHAIN_USAGE_LAST = SWAP_CHAIN_USAGE_COPY_SOURCE,
+}

@@ -1,0 +1,8 @@
+namespace Diligent;
+
+public enum SCALING_MODE
+{
+    SCALING_MODE_UNSPECIFIED = 0,
+    SCALING_MODE_CENTERED = 1,
+    SCALING_MODE_STRETCHED = 2,
+}

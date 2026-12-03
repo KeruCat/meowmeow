@@ -1,0 +1,29 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <!-- Must match the platform: the library has a separate build per platform -->
+    <TargetFramework Condition="$([MSBuild]::IsOSPlatform('Windows'))">net10.0-windows</TargetFramework>
+    <TargetFramework Condition="!$([MSBuild]::IsOSPlatform('Windows'))">net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+
+    <!-- win-x64 / linux-x64 / ... : which folder of native/ belongs to this machine -->
+    <NativeArch>$([System.Runtime.InteropServices.RuntimeInformation]::OSArchitecture.ToString().ToLowerInvariant())</NativeArch>
+    <NativeRid Condition="$([MSBuild]::IsOSPlatform('Windows'))">win-$(NativeArch)</NativeRid>
+    <NativeRid Condition="$([MSBuild]::IsOSPlatform('Linux'))">linux-$(NativeArch)</NativeRid>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Diligent.Native\Diligent.Native.csproj" />
+    <ProjectReference Include="..\DiligentNet\DiligentNet.csproj" />
+  </ItemGroup>
+
+  <!-- Copy the native libraries built by CMake next to the executable -->
+  <ItemGroup Condition="'$(NativeRid)' != ''">
+    <None Include="..\..\native\$(NativeRid)\*"
+          Link="%(Filename)%(Extension)"
+          CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+</Project>

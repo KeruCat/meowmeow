@@ -1,0 +1,111 @@
+[project]
+project=DiligentNet.csproj
+language=C#
+lastDtbSucceeded
+
+[sliceDimensions]
+TargetFramework=net10.0-android36.0
+
+[properties]
+AssemblyName=DiligentNet
+BaseIntermediateOutputPath=obj/
+BaseOutputPath=bin/
+DebugSymbols=true
+HotReloadBrowserToolsEnabled=false
+IntermediateOutputPath=obj/Debug/net10.0-android36.0/
+MaxSupportedLangVersion=14.0
+Optimize=false
+OutputType=Library
+ProjectAssetsFile=<PATH>obj/project.assets.json
+RootNamespace=DiligentNet
+TargetFramework=net10.0-android36.0
+TargetFrameworkIdentifier=.NETCoreApp
+TargetFrameworkVersion=v10.0
+TargetPath=<PATH>bin/Debug/net10.0-android36.0/DiligentNet.dll
+TargetRefPath=<PATH>obj/Debug/net10.0-android36.0/ref/DiligentNet.dll
+TemporaryDependencyNodeTargetIdentifier=net10.0-android36.0
+
+[commandLineArguments]
+/noconfig
+/unsafe+
+/checked-
+/nowarn:1701,1702,CS1573,CS1591,1701,1702,8002
+/fullpaths
+/nostdlib+
+/errorreport:prompt
+/warn:10
+/doc:bin/Debug/net10.0-android36.0/DiligentNet.xml
+/define:TRACE;DEBUG;NET;NET10_0;NETCOREAPP;ANDROID;ANDROID36_0;NET5_0_OR_GREATER;NET6_0_OR_GREATER;NET7_0_OR_GREATER;NET8_0_OR_GREATER;NET9_0_OR_GREATER;NET10_0_OR_GREATER;NETCOREAPP1_0_OR_GREATER;NETCOREAPP1_1_OR_GREATER;NETCOREAPP2_0_OR_GREATER;NETCOREAPP2_1_OR_GREATER;NETCOREAPP2_2_OR_GREATER;NETCOREAPP3_0_OR_GREATER;NETCOREAPP3_1_OR_GREATER;ANDROID21_0_OR_GREATER;ANDROID22_0_OR_GREATER;ANDROID23_0_OR_GREATER;ANDROID24_0_OR_GREATER;ANDROID25_0_OR_GREATER;ANDROID26_0_OR_GREATER;ANDROID27_0_OR_GREATER;ANDROID28_0_OR_GREATER;ANDROID29_0_OR_GREATER;ANDROID30_0_OR_GREATER;ANDROID31_0_OR_GREATER;ANDROID32_0_OR_GREATER;ANDROID33_0_OR_GREATER;ANDROID34_0_OR_GREATER;ANDROID35_0_OR_GREATER;ANDROID36_0_OR_GREATER;__XAMARIN_ANDROID_v1_0__;__MOBILE__;__ANDROID__;__ANDROID_1__;__ANDROID_2__;__ANDROID_3__;__ANDROID_4__;__ANDROID_5__;__ANDROID_6__;__ANDROID_7__;__ANDROID_8__;__ANDROID_9__;__ANDROID_10__;__ANDROID_11__;__ANDROID_12__;__ANDROID_13__;__ANDROID_14__;__ANDROID_15__;__ANDROID_16__;__ANDROID_17__;__ANDROID_18__;__ANDROID_19__;__ANDROID_20__;__ANDROID_21__;__ANDROID_22__;__ANDROID_23__;__ANDROID_24__;__ANDROID_25__;__ANDROID_26__;__ANDROID_27__;__ANDROID_28__;__ANDROID_29__;__ANDROID_30__;__ANDROID_31__;__ANDROID_32__;__ANDROID_33__;__ANDROID_34__;__ANDROID_35__;__ANDROID_36__
+/highentropyva+
+/nullable:enable
+/features:"InterceptorsNamespaces=;Microsoft.Extensions.Validation.Generated"
+/debug+
+/debug:portable
+/filealign:512
+/optimize-
+/out:obj/Debug/net10.0-android36.0/DiligentNet.dll
+/refout:obj/Debug/net10.0-android36.0/refint/DiligentNet.dll
+/target:library
+/warnaserror-
+/utf8output
+/deterministic+
+/langversion:14.0
+/warnaserror+:NU1605,SYSLIB0011
+
+[sourceFiles]
+obj/Debug/net10.0-android36.0/
+ .NETCoreApp,Version=v10.0.AssemblyAttributes.cs
+ DiligentNet.AssemblyInfo.cs
+ DiligentNet.GlobalUsings.g.cs
+ __Microsoft.Android.Resource.Designer.cs
+DeviceContext.cs
+DeviceOptions.cs
+DiligentException.cs
+DiligentLog.cs
+DiligentObject.cs
+GraphicsBackend.cs
+GraphicsDevice.cs
+MappedTexture.cs
+NativeWindowHandle.cs
+RenderDevice.cs
+SelfTest.cs
+SwapChain.cs
+SwapChainOptions.cs
+Texture.cs
+TextureDescription.cs
+TextureView.cs
+Utf8String.cs
+
+[frameworkPacks]
+Microsoft.NETCore.App.Ref
+
+[metadataReferences]
+../Diligent.Native/obj/Debug/net10.0-android36.0/ref/Diligent.Native.dll
+<DOTNET>/packs/Microsoft.Android.Ref.36/36.1.118/ref/net10.0/
+ Java.Interop.dll
+ Mono.Android.dll
+ Mono.Android.Export.dll
+ Mono.Android.Runtime.dll
+obj/Debug/net10.0-android36.0/_Microsoft.Android.Resource.Designer.dll
+
+[analyzerReferences]
+<DOTNET>/packs/Microsoft.Android.Ref.36/36.1.118/analyzers/dotnet/cs/Microsoft.Android.Sdk.Analysis.dll
+<NETSDK>/Sdks/Microsoft.NET.Sdk/analyzers/
+ Microsoft.CodeAnalysis.CSharp.NetAnalyzers.dll
+ Microsoft.CodeAnalysis.NetAnalyzers.dll
+
+[sdkAnalyzerConfigPolicy]
+Microsoft.NET.Sdk/analyzers
+
+[analyzerConfigFiles]
+obj/Debug/net10.0-android36.0/DiligentNet.GeneratedMSBuildEditorConfig.editorconfig
+
+[projectReferences]
+../Diligent.Native/Diligent.Native.csproj
+
+[capabilities]
+Android
+Mobile
+NativeAOT
+Pack
+SupportsHotReload

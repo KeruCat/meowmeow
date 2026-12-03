@@ -1,0 +1,16 @@
+namespace Diligent;
+
+[System.Flags]
+public enum _SAMPLE_COUNT
+{
+    SAMPLE_COUNT_NONE = 0,
+    SAMPLE_COUNT_1 = 1,
+    SAMPLE_COUNT_2 = 2,
+    SAMPLE_COUNT_4 = 4,
+    SAMPLE_COUNT_8 = 8,
+    SAMPLE_COUNT_16 = 16,
+    SAMPLE_COUNT_32 = 32,
+    SAMPLE_COUNT_64 = 64,
+    SAMPLE_COUNT_MAX = SAMPLE_COUNT_64,
+    SAMPLE_COUNT_ALL = (SAMPLE_COUNT_MAX << 1) - 1,
+}

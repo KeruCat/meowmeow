@@ -1,0 +1,16 @@
+C:\Users\false\OneDrive\Desktop\DiligentNet\dotnet\DiligentNet\bin\Release\net10.0-windows\DiligentNet.deps.json
+C:\Users\false\OneDrive\Desktop\DiligentNet\dotnet\DiligentNet\bin\Release\net10.0-windows\DiligentNet.dll
+C:\Users\false\OneDrive\Desktop\DiligentNet\dotnet\DiligentNet\bin\Release\net10.0-windows\DiligentNet.pdb
+C:\Users\false\OneDrive\Desktop\DiligentNet\dotnet\DiligentNet\bin\Release\net10.0-windows\Diligent.Native.dll
+C:\Users\false\OneDrive\Desktop\DiligentNet\dotnet\DiligentNet\bin\Release\net10.0-windows\Diligent.Native.pdb
+C:\Users\false\OneDrive\Desktop\DiligentNet\dotnet\DiligentNet\obj\Release\net10.0-windows\DiligentNet.csproj.AssemblyReference.cache
+C:\Users\false\OneDrive\Desktop\DiligentNet\dotnet\DiligentNet\obj\Release\net10.0-windows\DiligentNet.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\false\OneDrive\Desktop\DiligentNet\dotnet\DiligentNet\obj\Release\net10.0-windows\DiligentNet.AssemblyInfoInputs.cache
+C:\Users\false\OneDrive\Desktop\DiligentNet\dotnet\DiligentNet\obj\Release\net10.0-windows\DiligentNet.AssemblyInfo.cs
+C:\Users\false\OneDrive\Desktop\DiligentNet\dotnet\DiligentNet\obj\Release\net10.0-windows\DiligentNet.csproj.CoreCompileInputs.cache
+C:\Users\false\OneDrive\Desktop\DiligentNet\dotnet\DiligentNet\obj\Release\net10.0-windows\DiligentNet.sourcelink.json
+C:\Users\false\OneDrive\Desktop\DiligentNet\dotnet\DiligentNet\obj\Release\net10.0-windows\Diligent.1CA7696B.Up2Date
+C:\Users\false\OneDrive\Desktop\DiligentNet\dotnet\DiligentNet\obj\Release\net10.0-windows\DiligentNet.dll
+C:\Users\false\OneDrive\Desktop\DiligentNet\dotnet\DiligentNet\obj\Release\net10.0-windows\refint\DiligentNet.dll
+C:\Users\false\OneDrive\Desktop\DiligentNet\dotnet\DiligentNet\obj\Release\net10.0-windows\DiligentNet.pdb
+C:\Users\false\OneDrive\Desktop\DiligentNet\dotnet\DiligentNet\obj\Release\net10.0-windows\ref\DiligentNet.dll

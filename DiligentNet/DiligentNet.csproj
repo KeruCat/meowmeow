@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <!-- Same three builds as Diligent.Native: a few Diligent structs differ per platform. -->
+    <TargetFrameworks>net10.0;net10.0-windows</TargetFrameworks>
+    <TargetFrameworks Condition="'$(NoAndroid)' != 'true'">$(TargetFrameworks);net10.0-android36.0</TargetFrameworks>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+
+    <RootNamespace>DiligentNet</RootNamespace>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Diligent.Native\Diligent.Native.csproj" />
+  </ItemGroup>
+
+</Project>

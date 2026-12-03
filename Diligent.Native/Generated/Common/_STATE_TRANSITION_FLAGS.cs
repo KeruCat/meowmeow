@@ -1,0 +1,10 @@
+namespace Diligent;
+
+[System.Flags]
+public enum _STATE_TRANSITION_FLAGS
+{
+    STATE_TRANSITION_FLAG_NONE = 0,
+    STATE_TRANSITION_FLAG_UPDATE_STATE = ((int)(1U << 0)),
+    STATE_TRANSITION_FLAG_DISCARD_CONTENT = ((int)(1U << 1)),
+    STATE_TRANSITION_FLAG_ALIASING = ((int)(1U << 2)),
+}

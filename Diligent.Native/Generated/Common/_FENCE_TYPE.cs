@@ -1,0 +1,8 @@
+namespace Diligent;
+
+public enum _FENCE_TYPE
+{
+    FENCE_TYPE_CPU_WAIT_ONLY = 0,
+    FENCE_TYPE_GENERAL = 1,
+    FENCE_TYPE_LAST = FENCE_TYPE_GENERAL,
+}

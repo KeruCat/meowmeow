@@ -1,0 +1,490 @@
+[project]
+project=Diligent.Native.csproj
+language=C#
+lastDtbSucceeded
+
+[sliceDimensions]
+TargetFramework=net10.0-windows
+
+[properties]
+AssemblyName=Diligent.Native
+BaseIntermediateOutputPath=obj/
+BaseOutputPath=bin/
+DebugSymbols=true
+HotReloadBrowserToolsEnabled=false
+IntermediateOutputPath=obj/Debug/net10.0-windows/
+MaxSupportedLangVersion=14.0
+Optimize=false
+OutputType=Library
+ProjectAssetsFile=<PATH>obj/project.assets.json
+RootNamespace=DiligentNet.Native
+TargetFramework=net10.0-windows
+TargetFrameworkIdentifier=.NETCoreApp
+TargetFrameworkVersion=v10.0
+TargetPath=<PATH>bin/Debug/net10.0-windows/Diligent.Native.dll
+TargetRefPath=<PATH>obj/Debug/net10.0-windows/ref/Diligent.Native.dll
+TemporaryDependencyNodeTargetIdentifier=net10.0-windows
+
+[commandLineArguments]
+/noconfig
+/unsafe+
+/checked-
+/nowarn:1701,1702,1701,1702,8002
+/fullpaths
+/nostdlib+
+/errorreport:prompt
+/warn:10
+/define:TRACE;HAS_BINDINGS;DEBUG;NET;NET10_0;NETCOREAPP;WINDOWS;WINDOWS7_0;NET5_0_OR_GREATER;NET6_0_OR_GREATER;NET7_0_OR_GREATER;NET8_0_OR_GREATER;NET9_0_OR_GREATER;NET10_0_OR_GREATER;NETCOREAPP1_0_OR_GREATER;NETCOREAPP1_1_OR_GREATER;NETCOREAPP2_0_OR_GREATER;NETCOREAPP2_1_OR_GREATER;NETCOREAPP2_2_OR_GREATER;NETCOREAPP3_0_OR_GREATER;NETCOREAPP3_1_OR_GREATER;WINDOWS7_0_OR_GREATER
+/highentropyva+
+/nullable:enable
+/features:"InterceptorsNamespaces=;Microsoft.Extensions.Validation.Generated"
+/debug+
+/debug:portable
+/filealign:512
+/optimize-
+/out:obj/Debug/net10.0-windows/Diligent.Native.dll
+/refout:obj/Debug/net10.0-windows/refint/Diligent.Native.dll
+/target:library
+/warnaserror-
+/utf8output
+/deterministic+
+/langversion:14.0
+/warnaserror+:NU1605,SYSLIB0011
+
+[sourceFiles]
+Generated/
+ Common/
+  AdapterMemoryInfo.cs
+  APIInfo.cs
+  AttachmentReference.cs
+  BeginRenderPassAttribs.cs
+  BindSparseResourceMemoryAttribs.cs
+  BLASBoundingBoxDesc.cs
+  BLASBuildBoundingBoxData.cs
+  BLASBuildTriangleData.cs
+  BLASTriangleDesc.cs
+  BlendStateDesc.cs
+  BottomLevelASDesc.cs
+  Box.cs
+  BufferData.cs
+  BufferDesc.cs
+  BufferFormat.cs
+  BufferProperties.cs
+  BufferViewDesc.cs
+  BuildBLASAttribs.cs
+  BuildTLASAttribs.cs
+  CommandQueueInfo.cs
+  ComputePipelineStateCreateInfo.cs
+  ComputeShaderProperties.cs
+  CopyBLASAttribs.cs
+  CopyTextureAttribs.cs
+  CopyTLASAttribs.cs
+  DearchiverCreateInfo.cs
+  DEBUG_MESSAGE_SEVERITY.cs
+  DepthStencilClearValue.cs
+  DepthStencilStateDesc.cs
+  DeviceContextCommandCounters.cs
+  DeviceContextDesc.cs
+  DeviceContextStats.cs
+  DeviceFeatures.cs
+  DeviceFeaturesVk.cs
+  DeviceMemoryCreateInfo.cs
+  DeviceMemoryDesc.cs
+  DeviceObjectAttribs.cs
+  DispatchComputeAttribs.cs
+  DispatchComputeIndirectAttribs.cs
+  DispatchTileAttribs.cs
+  DisplayModeAttribs.cs
+  DrawAttribs.cs
+  DrawCommandProperties.cs
+  DrawIndexedAttribs.cs
+  DrawIndexedIndirectAttribs.cs
+  DrawIndirectAttribs.cs
+  DrawMeshAttribs.cs
+  DrawMeshAttribsMtl.cs
+  DrawMeshIndirectAttribs.cs
+  EngineCreateInfo.cs
+  EngineD3D11CreateInfo.cs
+  EngineD3D12CreateInfo.cs
+  EngineMtlCreateInfo.cs
+  EngineVkCreateInfo.cs
+  EngineWebGPUCreateInfo.cs
+  FenceDesc.cs
+  FramebufferDesc.cs
+  FullScreenModeDesc.cs
+  GraphicsAdapterInfo.cs
+  GraphicsPipelineDesc.cs
+  GraphicsPipelineStateCreateInfo.cs
+  IAsyncTask.cs
+  IAsyncTaskMethods.cs
+  IAsyncTaskVtbl.cs
+  IBottomLevelAS.cs
+  IBottomLevelASMethods.cs
+  IBottomLevelASVtbl.cs
+  IBuffer.cs
+  IBufferMethods.cs
+  IBufferView.cs
+  IBufferViewMethods.cs
+  IBufferViewVtbl.cs
+  IBufferVtbl.cs
+  ICommandList.cs
+  ICommandListVtbl.cs
+  ICommandQueue.cs
+  ICommandQueueMethods.cs
+  ICommandQueueVtbl.cs
+  IDataBlob.cs
+  IDataBlobMethods.cs
+  IDataBlobVtbl.cs
+  IDearchiver.cs
+  IDearchiverMethods.cs
+  IDearchiverVtbl.cs
+  IDeviceContext.cs
+  IDeviceContextMethods.cs
+  IDeviceContextVtbl.cs
+  IDeviceMemory.cs
+  IDeviceMemoryMethods.cs
+  IDeviceMemoryVtbl.cs
+  IDeviceObject.cs
+  IDeviceObjectMethods.cs
+  IDeviceObjectVtbl.cs
+  IEngineFactory.cs
+  IEngineFactoryOpenGL.cs
+  IEngineFactoryOpenGLMethods.cs
+  IEngineFactoryOpenGLVtbl.cs
+  IEngineFactoryVk.cs
+  IEngineFactoryVkVtbl.cs
+  IEngineFactoryVtbl.cs
+  IFence.cs
+  IFenceMethods.cs
+  IFenceVtbl.cs
+  IFileStream.cs
+  IFileStreamMethods.cs
+  IFileStreamVtbl.cs
+  IFramebuffer.cs
+  IFramebufferVtbl.cs
+  IHLSL2GLSLConversionStream.cs
+  IHLSL2GLSLConversionStreamMethods.cs
+  IHLSL2GLSLConversionStreamVtbl.cs
+  IHLSL2GLSLConverter.cs
+  IHLSL2GLSLConverterMethods.cs
+  IHLSL2GLSLConverterVtbl.cs
+  IMemoryAllocator.cs
+  IMemoryAllocatorMethods.cs
+  IMemoryAllocatorVtbl.cs
+  ImmediateContextCreateInfo.cs
+  ImmutableSamplerDesc.cs
+  InputLayoutDesc.cs
+  InstanceMatrix.cs
+  INTERFACE_ID.cs
+  IObject.cs
+  IObjectMethods.cs
+  IObjectVtbl.cs
+  IPipelineResourceSignature.cs
+  IPipelineResourceSignatureMethods.cs
+  IPipelineResourceSignatureVtbl.cs
+  IPipelineState.cs
+  IPipelineStateCache.cs
+  IPipelineStateCacheMethods.cs
+  IPipelineStateCacheVtbl.cs
+  IPipelineStateMethods.cs
+  IPipelineStateVtbl.cs
+  IQuery.cs
+  IQueryMethods.cs
+  IQueryVtbl.cs
+  IReferenceCounters.cs
+  IReferenceCountersMethods.cs
+  IReferenceCountersVtbl.cs
+  IRenderDevice.cs
+  IRenderDeviceMethods.cs
+  IRenderDeviceVtbl.cs
+  IRenderPass.cs
+  IRenderPassVtbl.cs
+  IResourceMapping.cs
+  IResourceMappingMethods.cs
+  IResourceMappingVtbl.cs
+  ISampler.cs
+  ISamplerVtbl.cs
+  IShader.cs
+  IShaderBindingTable.cs
+  IShaderBindingTableMethods.cs
+  IShaderBindingTableVtbl.cs
+  IShaderMethods.cs
+  IShaderResourceBinding.cs
+  IShaderResourceBindingMethods.cs
+  IShaderResourceBindingVtbl.cs
+  IShaderResourceVariable.cs
+  IShaderResourceVariableMethods.cs
+  IShaderResourceVariableVtbl.cs
+  IShaderSourceInputStreamFactory.cs
+  IShaderSourceInputStreamFactoryMethods.cs
+  IShaderSourceInputStreamFactoryVtbl.cs
+  IShaderVtbl.cs
+  ISwapChain.cs
+  ISwapChainMethods.cs
+  ISwapChainVtbl.cs
+  ITexture.cs
+  ITextureMethods.cs
+  ITextureView.cs
+  ITextureViewMethods.cs
+  ITextureViewVtbl.cs
+  ITextureVtbl.cs
+  IThreadPool.cs
+  IThreadPoolMethods.cs
+  IThreadPoolVtbl.cs
+  ITopLevelAS.cs
+  ITopLevelASMethods.cs
+  ITopLevelASVtbl.cs
+  LayoutElement.cs
+  MappedTextureSubresource.cs
+  MeshShaderProperties.cs
+  Methods.cs
+  MultiDrawAttribs.cs
+  MultiDrawIndexedAttribs.cs
+  MultiDrawIndexedItem.cs
+  MultiDrawItem.cs
+  NDCAttribs.cs
+  OpenXRAttribs.cs
+  OptimizedClearValue.cs
+  PipelineResourceDesc.cs
+  PipelineResourceLayoutDesc.cs
+  PipelineResourceSignatureDesc.cs
+  PipelineStateCacheCreateInfo.cs
+  PipelineStateCacheDesc.cs
+  PipelineStateCreateInfo.cs
+  PipelineStateDesc.cs
+  PipelineStateUnpackInfo.cs
+  QueryDataBinaryOcclusion.cs
+  QueryDataDuration.cs
+  QueryDataOcclusion.cs
+  QueryDataPipelineStatistics.cs
+  QueryDataTimestamp.cs
+  QueryDesc.cs
+  QUERY_TYPE.cs
+  RasterizerStateDesc.cs
+  RayTracingGeneralShaderGroup.cs
+  RayTracingPipelineDesc.cs
+  RayTracingPipelineStateCreateInfo.cs
+  RayTracingProceduralHitShaderGroup.cs
+  RayTracingProperties.cs
+  RayTracingTriangleHitShaderGroup.cs
+  Rect.cs
+  RenderDeviceInfo.cs
+  RenderDeviceShaderVersionInfo.cs
+  RenderPassAttachmentDesc.cs
+  RenderPassDesc.cs
+  RenderPassUnpackInfo.cs
+  RenderTargetBlendDesc.cs
+  RENDER_DEVICE_TYPE.cs
+  ResolveTextureSubresourceAttribs.cs
+  ResourceMappingCreateInfo.cs
+  ResourceMappingEntry.cs
+  ResourceSignatureUnpackInfo.cs
+  SampleDesc.cs
+  SamplerDesc.cs
+  SamplerProperties.cs
+  SCALING_MODE.cs
+  SCANLINE_ORDER.cs
+  ScratchBufferSizes.cs
+  SetRenderTargetsAttribs.cs
+  ShaderBindingTableDesc.cs
+  ShaderCodeBufferDesc.cs
+  ShaderCodeVariableDesc.cs
+  ShaderCreateInfo.cs
+  ShaderDesc.cs
+  ShaderMacro.cs
+  ShaderMacroArray.cs
+  ShaderResourceDesc.cs
+  ShaderResourceVariableDesc.cs
+  ShaderUnpackInfo.cs
+  ShadingRateAttachment.cs
+  ShadingRateMode.cs
+  ShadingRateProperties.cs
+  SparseBufferMemoryBindInfo.cs
+  SparseBufferMemoryBindRange.cs
+  SparseBufferProperties.cs
+  SparseResourceProperties.cs
+  SparseTextureFormatInfo.cs
+  SparseTextureMemoryBindInfo.cs
+  SparseTextureMemoryBindRange.cs
+  SparseTextureProperties.cs
+  SpecializationConstant.cs
+  StateTransitionDesc.cs
+  StencilOpDesc.cs
+  SubpassDependencyDesc.cs
+  SubpassDesc.cs
+  SwapChainDesc.cs
+  TextureComponentMapping.cs
+  TextureData.cs
+  TextureDesc.cs
+  TextureFormatAttribs.cs
+  TextureFormatInfo.cs
+  TextureFormatInfoExt.cs
+  TextureProperties.cs
+  TextureSubResData.cs
+  TextureViewDesc.cs
+  TilePipelineDesc.cs
+  TilePipelineStateCreateInfo.cs
+  TLASBuildInfo.cs
+  TLASBuildInstanceData.cs
+  TLASInstanceDesc.cs
+  TopLevelASDesc.cs
+  TraceRaysAttribs.cs
+  TraceRaysIndirectAttribs.cs
+  UpdateIndirectRTBufferAttribs.cs
+  Version.cs
+  Viewport.cs
+  VulkanDescriptorPoolSize.cs
+  WaveOpProperties.cs
+  WebGPUResourceAttribs.cs
+  WriteBLASCompactedSizeAttribs.cs
+  WriteTLASCompactedSizeAttribs.cs
+  _ACCESS_FLAGS.cs
+  _ADAPTER_TYPE.cs
+  _ADAPTER_VENDOR.cs
+  _ASYNC_TASK_STATUS.cs
+  _ATTACHMENT_LOAD_OP.cs
+  _ATTACHMENT_STORE_OP.cs
+  _AXIS_SHADING_RATE.cs
+  _BIND_FLAGS.cs
+  _BIND_SHADER_RESOURCES_FLAGS.cs
+  _BLEND_FACTOR.cs
+  _BLEND_OPERATION.cs
+  _BUFFER_MODE.cs
+  _BUFFER_VIEW_TYPE.cs
+  _CLEAR_DEPTH_STENCIL_FLAGS.cs
+  _COLOR_MASK.cs
+  _COMMAND_QUEUE_TYPE.cs
+  _COMPARISON_FUNCTION.cs
+  _COMPONENT_TYPE.cs
+  _COPY_AS_MODE.cs
+  _CPU_ACCESS_FLAGS.cs
+  _CREATE_SHADER_SOURCE_INPUT_STREAM_FLAGS.cs
+  _CULL_MODE.cs
+  _D3D11_VALIDATION_FLAGS.cs
+  _D3D12_VALIDATION_FLAGS.cs
+  _DEVICE_FEATURE_STATE.cs
+  _DEVICE_MEMORY_TYPE.cs
+  _DRAW_COMMAND_CAP_FLAGS.cs
+  _DRAW_FLAGS.cs
+  _FENCE_TYPE.cs
+  _FILL_MODE.cs
+  _FILTER_TYPE.cs
+  _HIT_GROUP_BINDING_MODE.cs
+  _INPUT_ELEMENT_FREQUENCY.cs
+  _LOGIC_OPERATION.cs
+  _MAP_FLAGS.cs
+  _MAP_TYPE.cs
+  _MEMORY_PROPERTIES.cs
+  _MISC_BUFFER_FLAGS.cs
+  _MISC_TEXTURE_FLAGS.cs
+  _PIPELINE_RESOURCE_FLAGS.cs
+  _PIPELINE_SHADING_RATE_FLAGS.cs
+  _PIPELINE_STAGE_FLAGS.cs
+  _PIPELINE_STATE_STATUS.cs
+  _PIPELINE_TYPE.cs
+  _PRIMITIVE_TOPOLOGY.cs
+  _PSO_ARCHIVE_FLAGS.cs
+  _PSO_CACHE_FLAGS.cs
+  _PSO_CACHE_MODE.cs
+  _PSO_CREATE_FLAGS.cs
+  _PSO_UNPACK_FLAGS.cs
+  _QUEUE_PRIORITY.cs
+  _RAYTRACING_BUILD_AS_FLAGS.cs
+  _RAYTRACING_GEOMETRY_FLAGS.cs
+  _RAYTRACING_INSTANCE_FLAGS.cs
+  _RAY_TRACING_CAP_FLAGS.cs
+  _RESOURCE_DIMENSION.cs
+  _RESOURCE_DIMENSION_SUPPORT.cs
+  _RESOURCE_STATE.cs
+  _RESOURCE_STATE_TRANSITION_MODE.cs
+  _SAMPLER_FLAGS.cs
+  _SAMPLE_COUNT.cs
+  _SET_SHADER_RESOURCE_FLAGS.cs
+  _SET_VERTEX_BUFFERS_FLAGS.cs
+  _SHADER_CODE_BASIC_TYPE.cs
+  _SHADER_CODE_VARIABLE_CLASS.cs
+  _SHADER_COMPILER.cs
+  _SHADER_COMPILE_FLAGS.cs
+  _SHADER_OPTIMIZATION_LEVEL.cs
+  _SHADER_RESOURCE_TYPE.cs
+  _SHADER_RESOURCE_VARIABLE_TYPE.cs
+  _SHADER_RESOURCE_VARIABLE_TYPE_FLAGS.cs
+  _SHADER_SOURCE_LANGUAGE.cs
+  _SHADER_STATUS.cs
+  _SHADER_TYPE.cs
+  _SHADER_VARIABLE_FLAGS.cs
+  _SHADING_RATE.cs
+  _SHADING_RATE_CAP_FLAGS.cs
+  _SHADING_RATE_COMBINER.cs
+  _SHADING_RATE_FORMAT.cs
+  _SHADING_RATE_TEXTURE_ACCESS.cs
+  _SPARSE_RESOURCE_CAP_FLAGS.cs
+  _SPARSE_TEXTURE_FLAGS.cs
+  _STATE_TRANSITION_FLAGS.cs
+  _STATE_TRANSITION_TYPE.cs
+  _STENCIL_OP.cs
+  _SURFACE_TRANSFORM.cs
+  _SWAP_CHAIN_USAGE_FLAGS.cs
+  _TEXTURE_ADDRESS_MODE.cs
+  _TEXTURE_COMPONENT_SWIZZLE.cs
+  _TEXTURE_FORMAT.cs
+  _TEXTURE_VIEW_FLAGS.cs
+  _TEXTURE_VIEW_TYPE.cs
+  _UAV_ACCESS_FLAG.cs
+  _USAGE.cs
+  _VALIDATION_FLAGS.cs
+  _VALIDATION_LEVEL.cs
+  _VALUE_TYPE.cs
+  _VERIFY_SBT_FLAGS.cs
+  _WAVE_FEATURE.cs
+  _WEB_GPU_BINDING_TYPE.cs
+ Platform/
+  AAssetManager.android.cs
+  ANativeActivity.android.cs
+  AndroidNativeWindow.android.cs
+  EngineGLCreateInfo.android.cs
+  EngineGLCreateInfo.linux.cs
+  EngineGLCreateInfo.windows.cs
+  IEngineFactoryMethods.android.cs
+  IEngineFactoryMethods.linux+windows.cs
+  IEngineFactoryVkMethods.android.cs
+  IEngineFactoryVkMethods.linux.cs
+  IEngineFactoryVkMethods.windows.cs
+  LinuxNativeWindow.linux.cs
+  Win32NativeWindow.windows.cs
+ AbiCheck.g.cs
+obj/Debug/net10.0-windows/
+ .NETCoreApp,Version=v10.0.AssemblyAttributes.cs
+ Diligent.Native.AssemblyInfo.cs
+ Diligent.Native.GlobalUsings.g.cs
+Defaults.cs
+DefaultsProbe.cs
+EngineBackend.cs
+EngineFactoryProbe.cs
+InterfaceIdFixedBuffer.cs
+NativeLibraries.cs
+NativeTypeNameAttribute.cs
+ProbeResult.cs
+
+[frameworkPacks]
+Microsoft.NETCore.App.Ref
+
+[metadataReferences]
+
+[analyzerReferences]
+<NETSDK>/Sdks/Microsoft.NET.Sdk/analyzers/
+ Microsoft.CodeAnalysis.CSharp.NetAnalyzers.dll
+ Microsoft.CodeAnalysis.NetAnalyzers.dll
+
+[sdkAnalyzerConfigPolicy]
+Microsoft.NET.Sdk/analyzers
+
+[analyzerConfigFiles]
+obj/Debug/net10.0-windows/Diligent.Native.GeneratedMSBuildEditorConfig.editorconfig
+
+[projectReferences]
+
+[capabilities]
+NativeAOT
+Pack
+SupportsHotReload

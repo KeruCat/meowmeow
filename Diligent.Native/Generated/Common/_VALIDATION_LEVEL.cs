@@ -1,0 +1,8 @@
+namespace Diligent;
+
+public enum _VALIDATION_LEVEL
+{
+    VALIDATION_LEVEL_DISABLED = 0,
+    VALIDATION_LEVEL_1,
+    VALIDATION_LEVEL_2,
+}

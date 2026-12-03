@@ -1,0 +1,12 @@
+namespace Diligent;
+
+public enum _USAGE
+{
+    USAGE_IMMUTABLE = 0,
+    USAGE_DEFAULT,
+    USAGE_DYNAMIC,
+    USAGE_STAGING,
+    USAGE_UNIFIED,
+    USAGE_SPARSE,
+    USAGE_NUM_USAGES,
+}

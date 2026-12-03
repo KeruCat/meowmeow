@@ -1,0 +1,7 @@
+namespace Diligent;
+
+public enum _DEVICE_MEMORY_TYPE
+{
+    DEVICE_MEMORY_TYPE_UNDEFINED = 0,
+    DEVICE_MEMORY_TYPE_SPARSE = 1,
+}

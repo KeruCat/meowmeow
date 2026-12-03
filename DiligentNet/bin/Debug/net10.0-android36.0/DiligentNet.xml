@@ -1,0 +1,160 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>DiligentNet</name>
+    </assembly>
+    <members>
+        <member name="T:DiligentNet.DeviceContext">
+            <summary>Records and submits GPU commands.</summary>
+        </member>
+        <member name="M:DiligentNet.DeviceContext.SetRenderTarget(DiligentNet.TextureView,DiligentNet.TextureView)">
+            <summary>Makes <paramref name="renderTarget"/> (and optionally a depth buffer) the target of the next draw and clear calls.</summary>
+        </member>
+        <member name="M:DiligentNet.DeviceContext.ResetRenderTargets">
+            <summary>Unbinds the render targets. Do this before copying from or reading a texture that is bound as a target.</summary>
+        </member>
+        <member name="M:DiligentNet.DeviceContext.CopyTexture(DiligentNet.Texture,DiligentNet.Texture)">
+            <summary>Copies the first mip level and slice of one texture into another of the same size and format.</summary>
+        </member>
+        <member name="M:DiligentNet.DeviceContext.MapTextureForRead(DiligentNet.Texture,System.UInt32,System.UInt32)">
+            <summary>
+            Gives the CPU read access to a staging texture. The Vulkan backend never waits for the GPU here,
+            so call <see cref="M:DiligentNet.DeviceContext.WaitForIdle"/> after the copy that filled the texture. Dispose the result to unmap.
+            </summary>
+        </member>
+        <member name="M:DiligentNet.DeviceContext.Flush">
+            <summary>Sends the recorded commands to the GPU.</summary>
+        </member>
+        <member name="M:DiligentNet.DeviceContext.WaitForIdle">
+            <summary>Sends the commands and waits until the GPU has finished them.</summary>
+        </member>
+        <member name="M:DiligentNet.DeviceContext.FinishFrame">
+            <summary>Call once per frame after Present so Diligent can recycle per-frame resources.</summary>
+        </member>
+        <member name="P:DiligentNet.DeviceOptions.EnableValidation">
+            <summary>Turns on the Vulkan validation layers (needs the Vulkan SDK; ignored when it is missing).</summary>
+        </member>
+        <member name="P:DiligentNet.DeviceOptions.AdapterId">
+            <summary>Which GPU to use; null = Diligent chooses the best one.</summary>
+        </member>
+        <member name="T:DiligentNet.DiligentException">
+            <summary>An operation failed inside Diligent. The message includes the latest errors Diligent reported.</summary>
+        </member>
+        <member name="T:DiligentNet.DiligentLog">
+            <summary>Messages Diligent writes: validation errors, creation failures, warnings.</summary>
+        </member>
+        <member name="E:DiligentNet.DiligentLog.Message">
+            <summary>Raised for every message. May be raised from any thread.</summary>
+        </member>
+        <member name="M:DiligentNet.DiligentLog.RecentErrors">
+            <summary>The latest error messages, oldest first. Used to explain why something failed.</summary>
+        </member>
+        <member name="T:DiligentNet.DiligentObject">
+            <summary>
+            Base of every wrapped Diligent object. Diligent objects are reference counted: Dispose releases
+            the reference this wrapper holds. A finalizer releases it too if Dispose was forgotten, but
+            disposing explicitly (using) is the way to release GPU resources predictably.
+            </summary>
+        </member>
+        <member name="M:DiligentNet.DiligentObject.#ctor(System.IntPtr,System.Boolean)">
+            <param name="owned">True when this wrapper holds a reference that must be released.
+            False for objects Diligent only lends (for example the swap chain's back buffer view).</param>
+        </member>
+        <member name="T:DiligentNet.GraphicsDevice">
+            <summary>
+            The graphics device and its immediate context: the starting point of everything.
+            Dispose swap chains and resources before the device.
+            </summary>
+        </member>
+        <member name="T:DiligentNet.MappedTexture">
+            <summary>A mapped texture. Valid until disposed (dispose exactly once, for example with 'using').</summary>
+        </member>
+        <member name="P:DiligentNet.MappedTexture.RowStride">
+            <summary>Distance in bytes between the start of two rows.</summary>
+        </member>
+        <member name="M:DiligentNet.MappedTexture.GetRow(System.UInt32,System.Int32)">
+            <summary>The bytes of one row. <paramref name="byteCount"/> is usually width * bytes per pixel.</summary>
+        </member>
+        <member name="T:DiligentNet.NativeWindowHandle">
+            <summary>
+            Handle of the native window a swap chain draws into. Create it with the method for your window system;
+            the same code compiles on every platform and picking a handle of the wrong platform throws.
+            </summary>
+        </member>
+        <member name="M:DiligentNet.NativeWindowHandle.FromWin32(System.IntPtr)">
+            <summary>Windows: the HWND.</summary>
+        </member>
+        <member name="M:DiligentNet.NativeWindowHandle.FromX11(System.IntPtr,System.UInt32)">
+            <summary>Linux with Xlib: the Display* and the X11 window id.</summary>
+        </member>
+        <member name="M:DiligentNet.NativeWindowHandle.FromXcb(System.IntPtr,System.UInt32)">
+            <summary>Linux with XCB: the xcb_connection_t* and the X11 window id.</summary>
+        </member>
+        <member name="M:DiligentNet.NativeWindowHandle.FromWayland(System.IntPtr,System.IntPtr)">
+            <summary>Linux with Wayland: the wl_display* and the wl_surface*.</summary>
+        </member>
+        <member name="M:DiligentNet.NativeWindowHandle.FromAndroid(System.IntPtr)">
+            <summary>Android: the ANativeWindow* of a Surface.</summary>
+        </member>
+        <member name="T:DiligentNet.RenderDevice">
+            <summary>Creates GPU resources.</summary>
+        </member>
+        <member name="T:DiligentNet.SelfTest">
+            <summary>Checks the whole stack on the machine it runs on, without a window.</summary>
+        </member>
+        <member name="M:DiligentNet.SelfTest.RunHeadlessClear">
+            <summary>
+            Creates a Vulkan device, clears a small render target to a known colour, copies it to a staging
+            texture and reads one pixel back. Returns a one-line report that starts with OK or FAILED.
+            </summary>
+        </member>
+        <member name="T:DiligentNet.SwapChain">
+            <summary>The images that are shown in a window.</summary>
+        </member>
+        <member name="P:DiligentNet.SwapChain.CurrentBackBuffer">
+            <summary>The render target of the frame that is drawn now. It changes after every Present.</summary>
+        </member>
+        <member name="P:DiligentNet.SwapChain.DepthBuffer">
+            <summary>The depth buffer, or null when the swap chain was created without one.</summary>
+        </member>
+        <member name="M:DiligentNet.SwapChain.Present(System.UInt32)">
+            <param name="syncInterval">1 = wait for the screen refresh (vsync), 0 = do not wait.</param>
+        </member>
+        <member name="M:DiligentNet.SwapChain.Resize(System.UInt32,System.UInt32)">
+            <summary>Call when the window size changes.</summary>
+        </member>
+        <member name="P:DiligentNet.SwapChainOptions.Width">
+            <summary>0 = the size of the window.</summary>
+        </member>
+        <member name="P:DiligentNet.SwapChainOptions.Height">
+            <summary>0 = the size of the window.</summary>
+        </member>
+        <member name="P:DiligentNet.SwapChainOptions.ColorFormat">
+            <summary>null = Diligent's default (sRGB RGBA8).</summary>
+        </member>
+        <member name="P:DiligentNet.SwapChainOptions.DepthFormat">
+            <summary>null = Diligent's default (D32 float). TEX_FORMAT_UNKNOWN = no depth buffer.</summary>
+        </member>
+        <member name="P:DiligentNet.SwapChainOptions.BufferCount">
+            <summary>null = Diligent's default (2).</summary>
+        </member>
+        <member name="M:DiligentNet.Texture.GetDefaultView(Diligent._TEXTURE_VIEW_TYPE)">
+            <summary>The view Diligent created together with the texture. It lives as long as the texture does.</summary>
+        </member>
+        <member name="P:DiligentNet.TextureDescription.ArraySizeOrDepth">
+            <summary>Array slices for 2D array textures, depth for 3D textures.</summary>
+        </member>
+        <member name="T:DiligentNet.TextureView">
+            <summary>A view of a texture (render target, depth buffer, shader resource...). Not owned: do not dispose it.</summary>
+        </member>
+        <member name="T:DiligentNet.Utf8String">
+            <summary>A null-terminated UTF-8 copy of a string, as Diligent's const char* parameters need.</summary>
+        </member>
+        <member name="T:DiligentNet.Resource">
+            <summary>
+            Android Resource Designer class.
+            Exposes the Android Resource designer assembly into the project Namespace.
+            </summary>
+        </member>
+    </members>
+</doc>

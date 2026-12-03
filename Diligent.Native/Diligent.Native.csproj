@@ -1,0 +1,33 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <!--
+      One build per platform, because a few Diligent structs differ between platforms
+      (NativeWindow, and on Android the engine-factory function table):
+        net10.0              = Linux
+        net10.0-windows      = Windows       (defines WINDOWS)
+        net10.0-android36.0  = Android       (defines ANDROID)
+      Pass -p:NoAndroid=true to skip the Android build on a machine without the Android workload.
+    -->
+    <TargetFrameworks>net10.0;net10.0-windows</TargetFrameworks>
+    <TargetFrameworks Condition="'$(NoAndroid)' != 'true'">$(TargetFrameworks);net10.0-android36.0</TargetFrameworks>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+
+    <RootNamespace>DiligentNet.Native</RootNamespace>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <!-- The probe checks struct sizes only once the generator (tools/BindingGen) has produced Generated/ -->
+  <PropertyGroup Condition="Exists('$(MSBuildProjectDirectory)/Generated/AbiCheck.g.cs')">
+    <DefineConstants>$(DefineConstants);HAS_BINDINGS</DefineConstants>
+  </PropertyGroup>
+
+
+  <!-- The friendly layer uses the library and export names the loader already knows -->
+  <ItemGroup>
+    <InternalsVisibleTo Include="DiligentNet" />
+  </ItemGroup>
+
+</Project>

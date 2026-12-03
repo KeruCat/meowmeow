@@ -1,0 +1,16 @@
+/mnt/c/Users/false/OneDrive/Desktop/DiligentNet/dotnet/DiligentNet/bin/Release/net10.0/DiligentNet.deps.json
+/mnt/c/Users/false/OneDrive/Desktop/DiligentNet/dotnet/DiligentNet/bin/Release/net10.0/DiligentNet.dll
+/mnt/c/Users/false/OneDrive/Desktop/DiligentNet/dotnet/DiligentNet/bin/Release/net10.0/DiligentNet.pdb
+/mnt/c/Users/false/OneDrive/Desktop/DiligentNet/dotnet/DiligentNet/bin/Release/net10.0/Diligent.Native.dll
+/mnt/c/Users/false/OneDrive/Desktop/DiligentNet/dotnet/DiligentNet/bin/Release/net10.0/Diligent.Native.pdb
+/mnt/c/Users/false/OneDrive/Desktop/DiligentNet/dotnet/DiligentNet/obj/Release/net10.0/DiligentNet.csproj.AssemblyReference.cache
+/mnt/c/Users/false/OneDrive/Desktop/DiligentNet/dotnet/DiligentNet/obj/Release/net10.0/DiligentNet.GeneratedMSBuildEditorConfig.editorconfig
+/mnt/c/Users/false/OneDrive/Desktop/DiligentNet/dotnet/DiligentNet/obj/Release/net10.0/DiligentNet.AssemblyInfoInputs.cache
+/mnt/c/Users/false/OneDrive/Desktop/DiligentNet/dotnet/DiligentNet/obj/Release/net10.0/DiligentNet.AssemblyInfo.cs
+/mnt/c/Users/false/OneDrive/Desktop/DiligentNet/dotnet/DiligentNet/obj/Release/net10.0/DiligentNet.csproj.CoreCompileInputs.cache
+/mnt/c/Users/false/OneDrive/Desktop/DiligentNet/dotnet/DiligentNet/obj/Release/net10.0/DiligentNet.sourcelink.json
+/mnt/c/Users/false/OneDrive/Desktop/DiligentNet/dotnet/DiligentNet/obj/Release/net10.0/Diligent.1CA7696B.Up2Date
+/mnt/c/Users/false/OneDrive/Desktop/DiligentNet/dotnet/DiligentNet/obj/Release/net10.0/DiligentNet.dll
+/mnt/c/Users/false/OneDrive/Desktop/DiligentNet/dotnet/DiligentNet/obj/Release/net10.0/refint/DiligentNet.dll
+/mnt/c/Users/false/OneDrive/Desktop/DiligentNet/dotnet/DiligentNet/obj/Release/net10.0/DiligentNet.pdb
+/mnt/c/Users/false/OneDrive/Desktop/DiligentNet/dotnet/DiligentNet/obj/Release/net10.0/ref/DiligentNet.dll

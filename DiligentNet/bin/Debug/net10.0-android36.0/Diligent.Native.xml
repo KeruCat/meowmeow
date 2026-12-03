@@ -1,0 +1,65 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Diligent.Native</name>
+    </assembly>
+    <members>
+        <member name="T:DiligentNet.Native.Defaults">
+            <summary>
+            Gives Diligent structs the default values they have in C++.
+            In C++ many structs declare defaults (EngineCreateInfo.EngineAPIVersion, buffer sizes, ...), but a C#
+            struct starts out all zeros, which is often invalid. The values come from the native library
+            DiligentNetDefaults, which constructs the struct the C++ way (see tools/BindingGen).
+            </summary>
+            <example><c>var info = Defaults.Of&lt;EngineVkCreateInfo&gt;();</c></example>
+        </member>
+        <member name="T:DiligentNet.Native.DefaultsProbe">
+            <summary>Smoke test: checks that default values from the C++ side arrive in C#.</summary>
+        </member>
+        <member name="M:DiligentNet.Native.EngineBackendNames.LibraryName(DiligentNet.Native.EngineBackend)">
+            <summary>Base name of the native library (the CMake OUTPUT_NAME of the Diligent target).</summary>
+        </member>
+        <member name="M:DiligentNet.Native.EngineBackendNames.FactoryExport(DiligentNet.Native.EngineBackend)">
+            <summary>
+            Exported C function that returns the engine factory.
+            On Windows, Diligent exports functions without the "Diligent_" prefix,
+            whereas on Unix/Linux/Android they are exported with the "Diligent_" prefix.
+            </summary>
+        </member>
+        <member name="T:DiligentNet.Native.EngineFactoryProbe">
+            <summary>
+            Stage 1 smoke test: loads a backend library, gets its engine factory and makes ONE real
+            virtual call (IEngineFactory::GetAPIInfo) to read the Diligent API version.
+            If this works, library loading, exports and the vtable layout are correct on this OS.
+            </summary>
+        </member>
+        <member name="T:DiligentNet.Native.NativeLibraries">
+            <summary>Finds and loads the native Diligent libraries on Windows, Linux and Android.</summary>
+        </member>
+        <member name="M:DiligentNet.Native.NativeLibraries.Load(System.String)">
+            <param name="baseName">For example "GraphicsEngineVk".</param>
+        </member>
+        <member name="T:DiligentNet.Native.Resource">
+            <summary>
+            Android Resource Designer class.
+            Exposes the Android Resource designer assembly into the project Namespace.
+            </summary>
+        </member>
+        <member name="T:Diligent.AbiCheck">
+            <summary>Checks that the generated structs have the same size as in the native library.</summary>
+        </member>
+        <member name="F:Diligent.AbiCheck.ExpectedApiVersion">
+            <summary>DILIGENT_API_VERSION of the headers these bindings were generated from.</summary>
+        </member>
+        <member name="M:Diligent.AbiCheck.Verify(Diligent.APIInfo*)">
+            <returns>Descriptions of all mismatches; empty when everything matches.</returns>
+        </member>
+        <member name="T:Diligent.NativeTypeNameAttribute">
+            <summary>
+            Remembers which C type a generated member had in the Diligent headers (for example "size_t" or "Uint32").
+            ClangSharp puts this attribute on generated code but does not define it, so the project must.
+            It is only documentation: [Conditional("DEBUG")] removes it from release builds.
+            </summary>
+        </member>
+    </members>
+</doc>

@@ -1,0 +1,12 @@
+C:\Users\false\OneDrive\Desktop\DiligentNet\dotnet\Diligent.Native\obj\Release\net10.0-windows\Diligent.Native.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\false\OneDrive\Desktop\DiligentNet\dotnet\Diligent.Native\obj\Release\net10.0-windows\Diligent.Native.AssemblyInfoInputs.cache
+C:\Users\false\OneDrive\Desktop\DiligentNet\dotnet\Diligent.Native\obj\Release\net10.0-windows\Diligent.Native.AssemblyInfo.cs
+C:\Users\false\OneDrive\Desktop\DiligentNet\dotnet\Diligent.Native\obj\Release\net10.0-windows\Diligent.Native.csproj.CoreCompileInputs.cache
+C:\Users\false\OneDrive\Desktop\DiligentNet\dotnet\Diligent.Native\obj\Release\net10.0-windows\Diligent.Native.sourcelink.json
+C:\Users\false\OneDrive\Desktop\DiligentNet\dotnet\Diligent.Native\bin\Release\net10.0-windows\Diligent.Native.deps.json
+C:\Users\false\OneDrive\Desktop\DiligentNet\dotnet\Diligent.Native\bin\Release\net10.0-windows\Diligent.Native.dll
+C:\Users\false\OneDrive\Desktop\DiligentNet\dotnet\Diligent.Native\bin\Release\net10.0-windows\Diligent.Native.pdb
+C:\Users\false\OneDrive\Desktop\DiligentNet\dotnet\Diligent.Native\obj\Release\net10.0-windows\Diligent.Native.dll
+C:\Users\false\OneDrive\Desktop\DiligentNet\dotnet\Diligent.Native\obj\Release\net10.0-windows\refint\Diligent.Native.dll
+C:\Users\false\OneDrive\Desktop\DiligentNet\dotnet\Diligent.Native\obj\Release\net10.0-windows\Diligent.Native.pdb
+C:\Users\false\OneDrive\Desktop\DiligentNet\dotnet\Diligent.Native\obj\Release\net10.0-windows\ref\Diligent.Native.dll

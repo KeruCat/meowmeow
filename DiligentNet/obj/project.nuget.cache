@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "yeXvNigIEOY=",
+  "success": true,
+  "projectFilePath": "/mnt/c/Users/false/OneDrive/Desktop/DiligentNet/dotnet/DiligentNet/DiligentNet.csproj",
+  "expectedPackageFiles": [
+    "/home/keru/.nuget/packages/microsoft.windowsdesktop.app.ref/10.0.15/microsoft.windowsdesktop.app.ref.10.0.15.nupkg.sha512",
+    "/home/keru/.nuget/packages/microsoft.windowsdesktop.app.ref/10.0.15/microsoft.windowsdesktop.app.ref.10.0.15.nupkg.sha512"
+  ],
+  "logs": []
+}
